@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Theme chính cho ứng dụng TV -->
+    <style name="Theme.TVAndroidApp" parent="Theme.Leanback.Browse">
+        <!-- Màu sắc cơ bản -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+
+        <!-- Đảm bảo các thuộc tính card view được định nghĩa -->
+        <item name="imageCardViewStyle">@style/Widget.Leanback.ImageCardView</item>
+    </style>
+</resources>

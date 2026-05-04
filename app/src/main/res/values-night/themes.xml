@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.TVAndroidApp" parent="Theme.Leanback">
+        <item name="colorPrimary">@color/purple_200</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+
+        <!-- Đồng bộ thuộc tính style cho CardView ở chế độ tối -->
+        <item name="imageCardViewStyle">@style/Widget.Leanback.ImageCardView</item>
+    </style>
+</resources>
